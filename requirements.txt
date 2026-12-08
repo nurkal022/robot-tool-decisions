@@ -1,0 +1,7 @@
+jsonschema>=4.0
+# training and model evaluation only (GPU):
+# torch
+# transformers
+# trl
+# peft
+# unsloth

@@ -1,0 +1,47 @@
+{
+ "human60": {
+  "false_action_rate": 0.9722222222222222,
+  "missed_action_rate": 0.0,
+  "by_lang": {
+   "en": {
+    "n": 20,
+    "exact": 0.0,
+    "macro_f1_4_coarse": 0.14285714285714285
+   },
+   "kk": {
+    "n": 21,
+    "exact": 0.0,
+    "macro_f1_4_coarse": 0.13793103448275862
+   },
+   "ru": {
+    "n": 19,
+    "exact": 0.0,
+    "macro_f1_4_coarse": 0.15384615384615385
+   }
+  },
+  "n": 60,
+  "exact": 0.0,
+  "exact_ci": [
+   0.0,
+   0.0
+  ],
+  "valid": 0.9833333333333333,
+  "hallucinated": 0.0,
+  "out_of_range": 0.016666666666666666,
+  "name_f1": 0.0,
+  "macro_f1_5": 0.16376306620209058,
+  "macro_f1_5_ci": [
+   0.10298102981029808,
+   0.21833333333333335
+  ],
+  "macro_f1_4_coarse": 0.14457831325301204,
+  "exact_by_decision": {
+   "call": 0.0,
+   "multi_call": 0.0,
+   "wait": 0.0,
+   "ask": 0.0,
+   "refuse": 0.0
+  }
+ },
+ "unparsed_rate": 0.0
+}

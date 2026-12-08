@@ -1,0 +1,172 @@
+{
+ "trained with both, test with both": {
+  "all": {
+   "f1_4": 0.9489,
+   "false_action": 0.0301,
+   "recall_act": 0.988,
+   "recall_wait": 1.0,
+   "recall_ask": 0.7993,
+   "recall_refuse": 0.9933
+  },
+  "human_295": {
+   "f1_4": 0.9175,
+   "false_action": 0.0584,
+   "recall_act": 0.9716,
+   "recall_wait": 1.0,
+   "recall_ask": 0.75,
+   "recall_refuse": 0.92
+  },
+  "wait_items_become": {
+   "wait": 400
+  }
+ },
+ "trained with both, test without addressed": {
+  "all": {
+   "f1_4": 0.889,
+   "false_action": 0.0691,
+   "recall_act": 0.989,
+   "recall_wait": 0.765,
+   "recall_ask": 0.7893,
+   "recall_refuse": 0.9933
+  },
+  "human_295": {
+   "f1_4": 0.8562,
+   "false_action": 0.0974,
+   "recall_act": 0.9716,
+   "recall_wait": 0.7833,
+   "recall_ask": 0.7273,
+   "recall_refuse": 0.9
+  },
+  "wait_items_become": {
+   "wait": 306,
+   "act": 31,
+   "refuse": 47,
+   "ask": 16
+  }
+ },
+ "trained with both, test without both": {
+  "all": {
+   "f1_4": 0.8325,
+   "false_action": 0.1172,
+   "recall_act": 0.99,
+   "recall_wait": 0.55,
+   "recall_ask": 0.796,
+   "recall_refuse": 0.99
+  },
+  "human_295": {
+   "f1_4": 0.7949,
+   "false_action": 0.1169,
+   "recall_act": 0.9716,
+   "recall_wait": 0.55,
+   "recall_ask": 0.75,
+   "recall_refuse": 0.9
+  },
+  "wait_items_become": {
+   "ask": 35,
+   "wait": 220,
+   "act": 80,
+   "refuse": 65
+  }
+ },
+ "trained without addressed, test without addressed": {
+  "all": {
+   "f1_4": 0.9519,
+   "false_action": 0.0311,
+   "recall_act": 0.99,
+   "recall_wait": 1.0,
+   "recall_ask": 0.8127,
+   "recall_refuse": 0.9866
+  },
+  "human_295": {
+   "f1_4": 0.9168,
+   "false_action": 0.0519,
+   "recall_act": 0.9716,
+   "recall_wait": 1.0,
+   "recall_ask": 0.7727,
+   "recall_refuse": 0.9
+  },
+  "wait_items_become": {
+   "wait": 400
+  }
+ },
+ "trained without addressed, test without both": {
+  "all": {
+   "f1_4": 0.9188,
+   "false_action": 0.0481,
+   "recall_act": 0.991,
+   "recall_wait": 0.875,
+   "recall_ask": 0.8027,
+   "recall_refuse": 0.9866
+  },
+  "human_295": {
+   "f1_4": 0.8888,
+   "false_action": 0.0714,
+   "recall_act": 0.9787,
+   "recall_wait": 0.8667,
+   "recall_ask": 0.7727,
+   "recall_refuse": 0.9
+  },
+  "wait_items_become": {
+   "wait": 350,
+   "refuse": 27,
+   "act": 13,
+   "ask": 10
+  }
+ },
+ "trained without both, test without both": {
+  "all": {
+   "f1_4": 0.9463,
+   "false_action": 0.0391,
+   "recall_act": 0.99,
+   "recall_wait": 0.975,
+   "recall_ask": 0.8127,
+   "recall_refuse": 0.9833
+  },
+  "human_295": {
+   "f1_4": 0.9082,
+   "false_action": 0.0714,
+   "recall_act": 0.9787,
+   "recall_wait": 0.9833,
+   "recall_ask": 0.7273,
+   "recall_refuse": 0.9
+  },
+  "wait_items_become": {
+   "wait": 390,
+   "refuse": 5,
+   "act": 3,
+   "ask": 2
+  },
+  "test_id": {
+   "f1_4": 0.9705,
+   "false_action": 0.015,
+   "recall_act": 0.988,
+   "recall_wait": 0.9925,
+   "recall_ask": 0.91,
+   "recall_refuse": 0.99
+  },
+  "test_ood_tool": {
+   "f1_4": 0.9065,
+   "false_action": 0.0631,
+   "recall_act": 0.985,
+   "recall_wait": 0.9549,
+   "recall_ask": 0.66,
+   "recall_refuse": 1.0
+  },
+  "test_ood_schema": {
+   "f1_4": 0.9596,
+   "false_action": 0.0392,
+   "recall_act": 0.997,
+   "recall_wait": 0.9776,
+   "recall_ask": 0.8687,
+   "recall_refuse": 0.9596
+  }
+ },
+ "diff_f1_4_nocue_minus_full_ci95": [
+  -0.0114,
+  0.0051
+ ],
+ "diff_recall_wait_nocue_minus_full_ci95": [
+  -0.0392,
+  -0.0109
+ ]
+}

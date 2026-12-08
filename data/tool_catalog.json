@@ -1,0 +1,445 @@
+{
+ "head": [
+  {
+   "type": "function",
+   "function": {
+    "name": "look_at",
+    "description": "Turn the robot head. pan: left(-)/right(+), tilt: down(-)/up(+), degrees.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "pan": {
+       "type": "integer",
+       "minimum": -90,
+       "maximum": 90
+      },
+      "tilt": {
+       "type": "integer",
+       "minimum": -30,
+       "maximum": 30
+      }
+     },
+     "required": [
+      "pan",
+      "tilt"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "head_gesture",
+    "description": "Perform a head gesture.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "gesture": {
+       "type": "string",
+       "enum": [
+        "nod",
+        "shake",
+        "scan",
+        "turn_to_speaker"
+       ]
+      }
+     },
+     "required": [
+      "gesture"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "speech": [
+  {
+   "type": "function",
+   "function": {
+    "name": "speak",
+    "description": "Say a phrase aloud with the TTS voice.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "text": {
+       "type": "string",
+       "minLength": 1
+      },
+      "lang": {
+       "type": "string",
+       "enum": [
+        "kk",
+        "ru",
+        "en"
+       ]
+      },
+      "style": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "warm",
+        "excited",
+        "calm"
+       ]
+      },
+      "intent": {
+       "type": "string",
+       "enum": [
+        "inform",
+        "social",
+        "clarify",
+        "decline"
+       ]
+      }
+     },
+     "required": [
+      "text",
+      "lang",
+      "intent"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "sound": [
+  {
+   "type": "function",
+   "function": {
+    "name": "play_sound",
+    "description": "Play a short sound from the library.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "name": {
+       "type": "string",
+       "enum": [
+        "chime",
+        "alert",
+        "applause",
+        "laugh",
+        "notification",
+        "lullaby"
+       ]
+      }
+     },
+     "required": [
+      "name"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "set_volume",
+    "description": "Set speaker volume.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "level": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 100
+      }
+     },
+     "required": [
+      "level"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "display": [
+  {
+   "type": "function",
+   "function": {
+    "name": "show_emotion",
+    "description": "Show a facial expression on the face screen.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "emotion": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "sad",
+        "angry",
+        "surprise",
+        "fear",
+        "disgust"
+       ]
+      },
+      "intensity": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "duration_sec": {
+       "type": "number",
+       "minimum": 0.5,
+       "maximum": 10
+      }
+     },
+     "required": [
+      "emotion"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "led": [
+  {
+   "type": "function",
+   "function": {
+    "name": "set_led",
+    "description": "Set the chest LED ring.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "color": {
+       "type": "string",
+       "enum": [
+        "white",
+        "red",
+        "green",
+        "blue",
+        "yellow",
+        "purple",
+        "off"
+       ]
+      },
+      "pattern": {
+       "type": "string",
+       "enum": [
+        "solid",
+        "blink",
+        "pulse"
+       ]
+      }
+     },
+     "required": [
+      "color"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "arms": [
+  {
+   "type": "function",
+   "function": {
+    "name": "move_arm",
+    "description": "Move one arm. shoulder: down(-90)..up(90), elbow: 0 straight..120 bent.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "side": {
+       "type": "string",
+       "enum": [
+        "left",
+        "right"
+       ]
+      },
+      "shoulder": {
+       "type": "integer",
+       "minimum": -90,
+       "maximum": 90
+      },
+      "elbow": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 120
+      }
+     },
+     "required": [
+      "side",
+      "shoulder"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "wave",
+    "description": "Wave hello or goodbye with one arm.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "side": {
+       "type": "string",
+       "enum": [
+        "left",
+        "right"
+       ]
+      }
+     },
+     "required": [
+      "side"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "memory": [
+  {
+   "type": "function",
+   "function": {
+    "name": "remember",
+    "description": "Store a fact about a known person.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "person_id": {
+       "type": "string"
+      },
+      "fact": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "person_id",
+      "fact"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "recall",
+    "description": "Retrieve stored facts about a person.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "person_id": {
+       "type": "string"
+      },
+      "query": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "person_id"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "reminder": [
+  {
+   "type": "function",
+   "function": {
+    "name": "set_reminder",
+    "description": "Schedule a spoken reminder for a person.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "person_id": {
+       "type": "string"
+      },
+      "time": {
+       "type": "string",
+       "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+      },
+      "text": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "person_id",
+      "time",
+      "text"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "camera": [
+  {
+   "type": "function",
+   "function": {
+    "name": "take_photo",
+    "description": "Take a photo with the head camera.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "countdown_sec": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "track_person",
+    "description": "Keep the head pointed at a person while they move.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "person_id": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "person_id"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ],
+ "mobility": [
+  {
+   "type": "function",
+   "function": {
+    "name": "move_base",
+    "description": "Drive the wheeled base.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "direction": {
+       "type": "string",
+       "enum": [
+        "forward",
+        "backward",
+        "turn_left",
+        "turn_right"
+       ]
+      },
+      "distance_m": {
+       "type": "number",
+       "minimum": 0.1,
+       "maximum": 2.0
+      }
+     },
+     "required": [
+      "direction",
+      "distance_m"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ ]
+}

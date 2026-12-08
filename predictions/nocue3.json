@@ -1,0 +1,118 @@
+{
+ "with_cues": {
+  "test_id": {
+   "f1_4": 0.9535,
+   "false_action": 0.032,
+   "tool_f1": 0.9648,
+   "exact": 0.3498,
+   "loose": 0.8726,
+   "invented_tool": 0.0,
+   "recall_wait": 1.0
+  },
+  "test_ood_tool": {
+   "f1_4": 0.9064,
+   "false_action": 0.0531,
+   "tool_f1": 0.9442,
+   "exact": 0.4023,
+   "loose": 0.8361,
+   "invented_tool": 0.0,
+   "recall_wait": 1.0
+  },
+  "test_ood_schema": {
+   "f1_4": 0.9533,
+   "false_action": 0.0392,
+   "tool_f1": 0.9551,
+   "exact": 0.3268,
+   "loose": 0.8709,
+   "invented_tool": 0.0015,
+   "recall_wait": 1.0
+  },
+  "f1_4_sd": {
+   "test_id": 0.016,
+   "test_ood_tool": 0.0116,
+   "test_ood_schema": 0.0219
+  },
+  "human": {
+   "f1_4": 0.9009,
+   "f1_5": 0.8704,
+   "acc4": 0.9243,
+   "false_action": 0.0823
+  },
+  "args": {
+   "test_id": {
+    "same_tool_names": 0.8433,
+    "cat_given_names": 0.7731
+   },
+   "test_ood_tool": {
+    "same_tool_names": 0.7974,
+    "cat_given_names": 0.806
+   },
+   "test_ood_schema": {
+    "same_tool_names": 0.8234,
+    "cat_given_names": 0.6934
+   }
+  }
+ },
+ "no_cues": {
+  "test_id": {
+   "f1_4": 0.9662,
+   "false_action": 0.02,
+   "tool_f1": 0.9727,
+   "exact": 0.3513,
+   "loose": 0.8916,
+   "invented_tool": 0.0,
+   "recall_wait": 0.9975
+  },
+  "test_ood_tool": {
+   "f1_4": 0.9053,
+   "false_action": 0.045,
+   "tool_f1": 0.9454,
+   "exact": 0.3958,
+   "loose": 0.8386,
+   "invented_tool": 0.0,
+   "recall_wait": 0.9699
+  },
+  "test_ood_schema": {
+   "f1_4": 0.9574,
+   "false_action": 0.0311,
+   "tool_f1": 0.967,
+   "exact": 0.3253,
+   "loose": 0.8924,
+   "invented_tool": 0.0,
+   "recall_wait": 0.9751
+  },
+  "f1_4_sd": {
+   "test_id": 0.0037,
+   "test_ood_tool": 0.0113,
+   "test_ood_schema": 0.0047
+  },
+  "human": {
+   "f1_4": 0.9082,
+   "f1_5": 0.8706,
+   "acc4": 0.9288,
+   "false_action": 0.0671
+  },
+  "args": {
+   "test_id": {
+    "same_tool_names": 0.8603,
+    "cat_given_names": 0.7576
+   },
+   "test_ood_tool": {
+    "same_tool_names": 0.8084,
+    "cat_given_names": 0.8124
+   },
+   "test_ood_schema": {
+    "same_tool_names": 0.8643,
+    "cat_given_names": 0.687
+   }
+  }
+ },
+ "diff_all_f1_4_nocues_minus_cues_ci95": [
+  -0.0009,
+  0.0115
+ ],
+ "diff_all_false_action_nocues_minus_cues_ci95": [
+  -0.017,
+  -0.0019
+ ]
+}
